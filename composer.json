@@ -32,7 +32,7 @@
         }
     },
     "require-dev": {
-        "testo/testo": "^0.10.62"
+        "phpunit/phpunit": "^12.0"
     },
     "autoload-dev": {
         "psr-4": {
@@ -41,8 +41,8 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "0.20.x-dev",
-            "dev-main": "0.20.x-dev"
+            "dev-master": "0.19.x-dev",
+            "dev-main": "0.19.x-dev"
         }
     },
     "config": {
